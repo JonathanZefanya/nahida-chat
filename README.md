@@ -25,10 +25,10 @@ Do this once, in PowerShell.
    irm https://ollama.com/install.ps1 | iex
    ```
 
-2. Download this project. Replace `USERNAME` with the GitHub account that hosts it:
+2. Download this project:
 
    ```powershell
-   git clone https://github.com/USERNAME/nahida-chat.git
+   git clone https://github.com/jonathanzefanya/nahida-chat.git
    cd nahida-chat
    ```
 
