@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+
+# Personal chat memory, never commit it
+memory*
+!memory.json.example
